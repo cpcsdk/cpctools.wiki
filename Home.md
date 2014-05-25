@@ -4,7 +4,7 @@ Building
 ======
  * Building CPCTools on Linux
  * [[Building CPCTools on Windows|build:cpctools:win]]
- * Building Reloaded on Linux
+ * [[Building Reloaded on Linux|build:reloaded:linux]]
  * [[Building Reloaded on Windows|build:reloaded:win]]
 
 User documentation
