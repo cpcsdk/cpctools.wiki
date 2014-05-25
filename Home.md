@@ -18,10 +18,11 @@ User documentation
 
 Links and other information
 ==================
- * Authors of the various projects gathered here
- * CapricePorts - a list of Caprice ports, from which we should get some bugfixes
- * ACE - A better CPC emulator for MorphOS
+ * [[Authors|info:authors]] of the various projects gathered here
+ * [[CapricePorts|info:caprice:ports]] - a list of Caprice ports, from which we should get some bugfixes
+ * [[ACE|http://ace.cpcscene.com]] - A better CPC emulator for MorphOS
  * vasm - A very good assembler for z80 and other CPUs
  * vlink - A linker to use with vasm for big projects
  * SDCC - The small device C compiler
  * retrodev - some more CPC tools
+ * [[dsktools|http://dsktools.berlios.de]] - write DSK files to real floppies under Linux.
