@@ -11,7 +11,7 @@ User documentation
 =============
  * [[cpcVideo]] - a tool for experimenting with CPC video modes, viewing pictures in CPC memory format, and developping effects with Lua scripts.
  * sampleMakefile - a generic makefile allowing the use of the various cpctools for easy development of CPC projects.
- * SNAMP - The snapshot audio file player!
+ * [[SNAMP]] - The snapshot audio file player!
  * Reloaded - An Amstrad CPC emulator based on Caprice
  * cpcfs - Manage DSK disk image files and insert or remove files from them
  * gfx2crtc - Convert PNG files or raw bitmaps to CPC screen format.
