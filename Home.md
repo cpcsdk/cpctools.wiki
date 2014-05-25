@@ -3,7 +3,7 @@ Hello everyone! Here is some snippets of documentation for the CPCTools and othe
 Building
 ======
  * Building CPCTools on Linux
- * Building CPCTools on Windows
+ * [[Building CPCTools on Windows|build:cpctools:win]]
  * Building Reloaded on Linux
  * Building Reloaded on Windows
 
