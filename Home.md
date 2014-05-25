@@ -9,7 +9,7 @@ Building
 
 User documentation
 =============
- * [cpcVideo] - a tool for experimenting with CPC video modes, viewing pictures in CPC memory format, and developping effects with Lua scripts.
+ * [[cpcVideo]] - a tool for experimenting with CPC video modes, viewing pictures in CPC memory format, and developping effects with Lua scripts.
  * sampleMakefile - a generic makefile allowing the use of the various cpctools for easy development of CPC projects.
  * SNAMP - The snapshot audio file player!
  * Reloaded - An Amstrad CPC emulator based on Caprice
