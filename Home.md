@@ -13,8 +13,8 @@ User documentation
  * sampleMakefile - a generic makefile allowing the use of the various cpctools for easy development of CPC projects.
  * [[SNAMP]] - The snapshot audio file player!
  * Reloaded - An Amstrad CPC emulator based on Caprice
- * cpcfs - Manage DSK disk image files and insert or remove files from them
- * gfx2crtc - Convert PNG files or raw bitmaps to CPC screen format.
+ * [[cpcfs|user:cpcfs]] - Manage DSK disk image files and insert or remove files from them
+ * [[gfx2crtc|user:gfx2crtc]] - Convert PNG files or raw bitmaps to CPC screen format.
 
 Links and other information
 ==================
