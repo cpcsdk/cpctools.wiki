@@ -5,9 +5,13 @@ cpcVideo allows you to display SCR, WIN and FON files on your PC. It also emulat
 
 How to use it
 =========
+
 Running
 ----------
-cpcVideo takes a single parameter which is the file to handle. On windows you can drop files on its icon or associate some file extensions to it. The recognized file extensions are:
+
+cpcVideo takes a single parameter which is the file to handle.
+On windows you can drop files on its icon or associate some file extensions to it.
+The recognized file extensions are:
 
  * SCR: OCP format CPC screen
  * WIN: OCP window
