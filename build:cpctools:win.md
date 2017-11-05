@@ -23,4 +23,4 @@ Run the CMake GUI wizard, and select the source directory (the cpctools/cpctools
  * Press configure again. This time it should work.
  * Press Generate and select the Visual Studio 12 generator (or the one matching the compiler you want to use)
  * Open the solution (CPCTools.sln in the build folder) with Visual Studio and generate it (F7 key)
- * Use the ALL_BUILD solution to compile everything. Then use the PACKAGE solution to generate the release zip file with the libcpc and the binaries.
+ * Use the ALL_BUILD solution to compile everything. Then use the PACKAGE solution to generate the release zip file with the libcpc and the binaries. Libdsk is automatically included, so you don't need to repackage it.
